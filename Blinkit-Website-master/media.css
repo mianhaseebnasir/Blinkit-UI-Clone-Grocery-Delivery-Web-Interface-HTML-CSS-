@@ -1,0 +1,171 @@
+@media only screen and (min-width: 200px) and (max-width: 667px) {
+
+    header {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .logo {
+        padding: 10px;
+    }
+
+    .headerAddress {
+        padding: 10px;
+    }
+
+    .headerLeft {
+        justify-content: center;
+    }
+
+    .searchBox button {
+        padding: 10px;
+    }
+
+    .headerBtn {
+        width: 100%;
+        margin-right: 0;
+        justify-content: center;
+    }
+
+    .BannerSection {
+        display: none;
+    }
+
+    .OrderBanner {
+        padding: 10px;
+        flex-direction: column;
+    }
+
+    .CategoryItems {
+        flex-basis: 25%;
+    }
+
+    .ProductSection {
+         padding: 20px 10px;
+    }
+
+    .ProductSection h2 {
+        font-size: 30px;
+    }
+
+    .ProductOuter {
+        flex-basis: 49%;
+        margin-bottom: 3%;
+    }
+
+    footer {
+        padding-top: 0;
+    }
+    
+    .footer-mid-Row1 {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .footer-mid-row1-right {
+        display: none;
+    }
+
+    .footer-mid-Row2 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-mid-Row2 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-mid-Row3 {
+        text-align: justify;
+        padding: 0 10px;
+    }
+
+    .border p {
+        text-align: center;
+    }
+    
+}
+
+
+
+
+
+
+@media only screen and (min-width: 667px) and (max-width: 1120px) {
+
+    header {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .logo {
+        padding: 30px;
+
+    }
+
+    .headerAddress {
+        padding: 10px;
+        margin-left: 5px;
+    }
+
+    .headerLeft {
+        gap: 20px;
+    }
+
+    .searchBox button {
+        padding: 10px;
+    }
+
+    .headerBtn {
+        position: fixed;
+        bottom: 0;
+        margin-right: 0;
+        width: 100%;
+        justify-content: center;
+        background-color: rgb(255, 255, 255);
+    }
+
+    .CategoryItems {
+        flex-basis: 20%;
+    }
+
+    .ProductSection  {
+        padding: 20px 10px;
+    }
+
+    .ProductRow {
+        justify-content: center;
+        gap: 3%;
+        
+    }
+
+    .ProductOuter {
+        flex-basis: 25%;
+        margin-bottom: 3%;
+    }
+
+      .footer-mid-Row1 {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+      .footer-mid-Row2 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .border {
+        border: none;
+    }
+
+    .border p {
+        padding: 45px 0;
+    }
+
+
+
+
+}
